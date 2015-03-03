@@ -1,3 +1,2 @@
-Welcome to the prestring wiki!
-
+sample
 - [[Poor man's fizzbuzz|fizzbuzz]]
